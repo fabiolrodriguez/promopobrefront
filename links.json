@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202611291100",
+    "title": "Cupons Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1795960839943,
+    "obs": "Cupons:\n▪️ 30% OFF, limite R$ 500: CUPOMDOML30\n▪️ 30% OFF, limite R$ 500: PROMONOML30\n▪️ 30% OFF, limite R$ 500: AMOMELI30\n▪️ 25% OFF, limite R$ 500: VALEAPENANOMELI25\n▪️ 25% OFF, limite R$ 500: COMMELI25\n▪️ 22% OFF, limite R$ 500: MAISOFERTAS22\n▪️ 15% OFF, limite R$ 500: PROMOFLASH15\n▪️ 15% OFF, limite R$ 500: SUPERPROMO15\n▪️ 15% OFF acima de R$ 199, limite R$ 80: CCOMELI\n▪️ 10% OFF acima de R$ 199, limite R$ 40: MELIHOE",
+    "expires_at": 1796133639943
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B0GFB1RG8B?tag=promopobre078-20",
     "title": "- Geladeira Brastemp Frost Free 385 Litros Duplex Branca - BRM46MB 110V",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/tk4yujqm.jpg",
@@ -16,15 +25,6 @@
     "price": 38.68,
     "added_at": 1795955866535,
     "obs": "Preço sujeito a alteração."
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202611290935",
-    "title": "NOVOS CUPONS DO ML",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1795955711741,
-    "obs": "Cupons:\n▪️ CUPOM: CCOMELI\n▪️ CUPOM: MELIHOE",
-    "expires_at": 1796128511741
   },
   {
     "url": "https://s.shopee.com.br/7KyvRvgFWp",
