@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://www.amazon.com.br/dp/B0H5LWHFMZ?tag=promopobre078-20&rp=202611291835",
+    "title": "Micro-ondas Philco 20L 127V",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/7lme1wec.jpg",
+    "category": "outros",
+    "price": 255,
+    "added_at": 1795988151653,
+    "obs": "Preço sujeito a alteração.",
+    "coupon": "BLACK60OFF",
+    "expires_at": 1796160951653
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B0H2JSCX82?tag=promopobre078-20&rp=202611291835",
     "title": "Fone de Ouvido Headset Havit Fuxi-H3 Plus Black, 5 Modos de Conexão, 2.4GHz, Bluetooth, Cabo USB e 3,5mm",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/7z78dp6f.jpg",
@@ -210,15 +221,6 @@
     "added_at": 1795950049507,
     "category": "saude",
     "price": 32.9
-  },
-  {
-    "url": "https://www.amazon.com.br/dp/B0H5LWHFMZ?tag=promopobre078-20",
-    "title": "Micro-ondas Philco 20L",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/583o4ivh.jpg",
-    "category": "outros",
-    "price": 315,
-    "added_at": 1795921291137,
-    "obs": "Preço sujeito a alteração."
   },
   {
     "url": "https://www.mercadolivre.com.br/p/MLB65352564?pdp_filters=item_id:MLB6275688670&matt_word=fabiorodriguez2008&matt_tool=12103040&rp=202611282046",
