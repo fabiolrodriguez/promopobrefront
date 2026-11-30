@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://www.amazon.com.br/dp/B0CJ9NVNW6?tag=promopobre078-20",
+    "title": "50% OFF limitado",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/yy3ithcw.jpg",
+    "category": "outros",
+    "price": 50,
+    "added_at": 1796066073137,
+    "obs": "Preço sujeito a alteração.",
+    "coupon": "PRIMEBLACK50",
+    "expires_at": 1796238873137
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B0FDLHZNS6?tag=promopobre078-20&rp=202611301612",
     "title": "Panela Frigideira Cerâmica De Indução E Gás 24Cm",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/wcfds5na.jpg",
