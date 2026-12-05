@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612042104",
+    "title": "CUPON NOVO NO MELI",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1796429064377,
+    "coupon": "ECONOMIZAMELI",
+    "expires_at": 1796601864377
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B07622KXDW?tag=promopobre078-20",
     "title": "Cafeteira 15 xicaras, 110V, Britânia",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/a73bj6ob.jpg",
@@ -206,15 +215,6 @@
     "price": 5,
     "added_at": 1796408547213,
     "obs": "Preço sujeito a alteração."
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612041511",
-    "title": "Novo Cupom Mercado Livre!",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1796407874409,
-    "coupon": "MELIF6",
-    "expires_at": 1796580674409
   },
   {
     "url": "https://www.amazon.com.br/dp/B0HJ477D13?tag=promopobre078-20",
