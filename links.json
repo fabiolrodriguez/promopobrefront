@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612060843",
+    "title": "Cupom Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1796557419930,
+    "coupon": "CBMELI",
+    "expires_at": 1796730219930
+  },
+  {
     "url": "https://www.mercadolivre.com.br/p/MLB33326974?pdp_filters=item_id:MLB5061595968&matt_word=fabiorodriguez2008&matt_tool=12103040&rp=202612060843",
     "title": "Air Fryer Bella Cuccina 12L 2 Grelhas 1700W BCFR05",
     "image": "https://http2.mlstatic.com/D_NQ_NP_678708-MLA114453159315_072026-F.jpg",
@@ -249,15 +258,6 @@
     "added_at": 1796496922740,
     "category": "outros",
     "price": 229.99
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612051554",
-    "title": "CARTINHAS NOVA NO MELI",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1796496878157,
-    "obs": "Cupons:\n▪️ CUPOM: MELI7A\n▪️ CUPOM: GMMELI",
-    "expires_at": 1796669678157
   },
   {
     "url": "https://www.mercadolivre.com.br/p/MLB76780230?pdp_filters=item_id:MLB5168216869&matt_word=fabiorodriguez2008&matt_tool=12103040",
