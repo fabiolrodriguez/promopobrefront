@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612061201",
+    "title": "CUPOM Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1796569301305,
+    "coupon": "MELIVY",
+    "expires_at": 1796742101305
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B0HJ9XLZG5?tag=promopobre078-20&rp=202612061201",
     "title": "Celular Samsung Galaxy S26 FE 128GB, 8GB RAM Tela 6,7 - Grafite",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/srpwp27w.jpg",
@@ -68,15 +77,6 @@
     "price": 80.75,
     "added_at": 1796559297136,
     "obs": "Preço sujeito a alteração."
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612060911",
-    "title": "Cupons Mercado Livre",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1796559109121,
-    "obs": "Cupons:\n▪️ 10% OFF acima de R$ 159, limite R$ 40: 9LMELI\n▪️ R$ 150 OFF acima de R$ 899: 9EMELI",
-    "expires_at": 1796731909121
   },
   {
     "url": "https://s.shopee.com.br/8VB44nkV5A",
