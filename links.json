@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612061917",
+    "title": "Cupons Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1796595436084,
+    "obs": "Cupons:\n▪️ R$ 100 OFF acima de R$ 999: MELIE9\n▪️ R$ 20 OFF acima de R$ 119: MELIB5\n▪️ R$ 40 OFF acima de R$ 399: 4UMELI",
+    "expires_at": 1796768236084
+  },
+  {
     "url": "https://www.mercadolivre.com.br/p/MLB22713582?pdp_filters=item_id:MLB6143798892&matt_word=fabiorodriguez2008&matt_tool=12103040",
     "title": "Torre Maleta de Ferramentas com Rodas Dewalt DWST60404 3 Módulos, Capacidade 50kg, Preta",
     "image": "https://http2.mlstatic.com/D_NQ_NP_671477-MLA100028533583_122025-F.jpg",
@@ -151,15 +160,6 @@
     "added_at": 1796575132158,
     "category": "outros",
     "price": 31.73
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612061201",
-    "title": "CUPOM Mercado Livre",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1796569301305,
-    "coupon": "MELIVY",
-    "expires_at": 1796742101305
   },
   {
     "url": "https://www.amazon.com.br/dp/B0HJ9XLZG5?tag=promopobre078-20&rp=202612061201",
