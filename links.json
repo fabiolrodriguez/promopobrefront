@@ -1,5 +1,16 @@
 [
   {
+    "url": "https://www.amazon.com.br/dp/B0DPB55MCY?tag=promopobre078-20&rp=202612090812",
+    "title": "Bepantol Derma Rosa mosqueta Hidratante Uniformizante 20g",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/5atmvbbx.jpg",
+    "category": "outros",
+    "price": 23.92,
+    "added_at": 1796814735935,
+    "obs": "Preço sujeito a alteração.",
+    "coupon": "BAYER",
+    "expires_at": 1796987535935
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B09CRHZV85?tag=promopobre078-20&rp=202612090811",
     "title": "Cereal Sucrilhos Original Kellogg s 1kg",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/h8eltwjy.jpg",
@@ -3490,15 +3501,6 @@
     "added_at": 1795615249801,
     "category": "saude",
     "price": 95
-  },
-  {
-    "url": "https://www.amazon.com.br/dp/B0DPB55MCY?tag=promopobre078-20",
-    "title": "Bepantol Derma Rosa Mosqueta Hidratante 20g",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/2io2ewif.jpg",
-    "category": "outros",
-    "price": 23.21,
-    "added_at": 1795612358492,
-    "obs": "Preço sujeito a alteração."
   },
   {
     "url": "https://www.amazon.com.br/dp/B0DD5LLFRY?tag=promopobre078-20",
