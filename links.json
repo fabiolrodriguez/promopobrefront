@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612090920",
+    "title": "Cupom Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1796818817205,
+    "obs": "Cupons:\n▪️ R$ 120 OFF acima de R$ 999: M9MELI\n▪️ R$ 20 OFF em R$ 119 em TODO O SITE: MELI03\n▪️ R$ 50 OFF em R$ 399 em TODO O SITE: MELIVC",
+    "expires_at": 1796991617205
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B0C6N14MW2?tag=promopobre078-20",
     "title": "Kit Limpeza Automotiva Completa Shampoo V-floc Revitalizador Intense Cera Tok Final Limpador Sintra Fast Pano Vonixx",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/rxmaa3hc.jpg",
@@ -128,15 +137,6 @@
     "added_at": 1796765445463,
     "category": "casa",
     "price": 20.8
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612081827",
-    "title": "OTTO CUPOM DO MELI",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1796765275251,
-    "coupon": "MEGADESCONTO",
-    "expires_at": 1796938075251
   },
   {
     "url": "https://www.amazon.com.br/dp/B0FPDW9PLB?tag=promopobre078-20",
