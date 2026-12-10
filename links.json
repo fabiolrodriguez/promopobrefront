@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612100902",
+    "title": "NOVO CUPOM NO MELI",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1796904130368,
+    "coupon": "VALEAGORA35",
+    "expires_at": 1797076930368
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B00G8301DY?tag=promopobre078-20",
     "title": "Café Melitta Sabor Da Fazenda 500g",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/0wszcfio.jpg",
@@ -273,15 +282,6 @@
     "price": 26.5,
     "added_at": 1796840998522,
     "obs": "Preço sujeito a alteração."
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612091513",
-    "title": "Cupons Mercado Livre",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1796840031525,
-    "obs": "Cupons:\n▪️ 15% OFF acima de R$ 89, limite R$ 20: MELIYR\n▪️ 15% OFF acima de R$ 129, limite R$ 80: MELI1P",
-    "expires_at": 1797012831525
   },
   {
     "url": "https://produto.mercadolivre.com.br/MLB-7012803980-kit-6-cuecas-boxer-nautica-microfibra-adulto-sortidas-00-liso-g-_JM?matt_word=fabiorodriguez2008&matt_tool=12103040",
