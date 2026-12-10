@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612101506",
+    "title": "Cupons Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1796925995701,
+    "obs": "Cupons:\n▪️ 15% OFF acima de R$ 99, limite R$ 40: TDMELI\n▪️ 15% OFF acima de R$ 999, limite R$ 160: LYMELI",
+    "expires_at": 1797098795701
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B0GFG8BP9G?tag=promopobre078-20",
     "title": "Bombom garoto Sortido Caixa 220g",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/eq65e4m0.jpg",
@@ -59,15 +68,6 @@
     "price": 38,
     "added_at": 1796919314647,
     "obs": "Preço sujeito a alteração."
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612101314",
-    "title": "Novos Cupons Mercado Livre!",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1796919275242,
-    "obs": "Cupons:\n▪️ Usem o cupom: MELIGO\n▪️ Usem o cupom: 53MELI",
-    "expires_at": 1797092075242
   },
   {
     "url": "https://s.shopee.com.br/40ilJaHC2D",
