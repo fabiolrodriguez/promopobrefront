@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612121303",
+    "title": "Cupons Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1797091402120,
+    "obs": "Cupons:\n▪️ 25% OFF acima de R$299, limite R$80: MEL10NK\n▪️ 20% OFF acima de R$79, limite R$150: GAMESELLER12",
+    "expires_at": 1797264202120
+  },
+  {
     "url": "https://s.shopee.com.br/2LaaZ388cQ",
     "title": "Cupom Shopee",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/f0tw5ya8.jpg",
@@ -108,15 +117,6 @@
     "added_at": 1797084048899,
     "category": "alimentos",
     "price": 53.9
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612121016",
-    "title": "Novo Cupom Mercado Livre!",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1797081397171,
-    "coupon": "OFFAQUIHOJE",
-    "expires_at": 1797254197171
   },
   {
     "url": "https://s.shopee.com.br/BW5ncqP7j",
