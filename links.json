@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612120002",
+    "title": "Cupons Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1797044547322,
+    "obs": "Cupons:\n▪️ 25% OFF, Limite de R$ 70 OFF em TODO O SITE: OQMELI\n▪️ 30% OFF, Limite de R$ 50 OFF em DECORAÇÃO E ELETROS: QKMELI\n▪️ 30% OFF, Limite de R$ 60 OFF em LOJAS OFICIAIS: CSMELI\n▪️ 30% OFF, Limite de R$ 80 OFF em MODA E BEM-ESTAR: 4AMELI\n▪️ 30% OFF, Limite de R$ 170 OFF em TUDO PRA SUA CASA: TTMELI\n▪️ 30% OFF, Limite de R$ 70 OFF em ENTREGAS FULL: 7NMELI",
+    "expires_at": 1797217347322
+  },
+  {
     "url": "https://s.shopee.com.br/3B9ggxF2pU",
     "title": "Cupom Shopee 20 OFF em compras acima de R$69",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/cncm92kd.jpg",
@@ -107,15 +116,6 @@
     "price": 466,
     "coupon": "FXMELIMAIS",
     "expires_at": 1797188833864
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612111604",
-    "title": "Novo Cupom Mercado Livre Meli+!",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1797015840210,
-    "coupon": "FXMELIMAIS",
-    "expires_at": 1797188640210
   },
   {
     "url": "https://s.shopee.com.br/9pga6Apnnd",
