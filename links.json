@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612131232",
+    "title": "Cupom Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1797175941495,
+    "coupon": "JRMELI",
+    "expires_at": 1797348741495
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B0CBCRP3BS?tag=promopobre078-20&rp=202612131232",
     "title": "Omo Lava-roupas líquido Ultra Power 1,8L",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/4esp736u.jpg",
@@ -44,15 +53,6 @@
     "price": 107.91,
     "coupon": "W9MELI",
     "expires_at": 1797340879040
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612131002",
-    "title": "Cupons Mercado Livre",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1797166974237,
-    "obs": "Cupons:\n▪️ 10% OFF acima de R$ 89, limite R$ 40: W9MELI\n▪️ 15% OFF acima de R$ 299, limite R$ 80: MELI8T",
-    "expires_at": 1797339774237
   },
   {
     "url": "https://www.mercadolivre.com.br/p/MLB55253153?pdp_filters=item_id:MLB6889668614&matt_word=fabiorodriguez2008&matt_tool=12103040",
