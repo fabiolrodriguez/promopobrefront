@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://www.amazon.com.br/dp/B00G8301DY?tag=promopobre078-20&rp=202612151934",
+    "title": "Café Melitta Sabor Da Fazenda 500g",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/8zs6t676.jpg",
+    "category": "outros",
+    "price": 22.57,
+    "added_at": 1797374091306,
+    "obs": "Preço sujeito a alteração."
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B076X6RBGG?tag=promopobre078-20",
     "title": "Pipoqueira Pop Time Britânia 220V",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/c0ahec4b.jpg",
@@ -1445,15 +1454,6 @@
     "category": "outros",
     "price": 67.19,
     "added_at": 1796907350404,
-    "obs": "Preço sujeito a alteração."
-  },
-  {
-    "url": "https://www.amazon.com.br/dp/B00G8301DY?tag=promopobre078-20",
-    "title": "Café Melitta Sabor Da Fazenda 500g",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/0wszcfio.jpg",
-    "category": "outros",
-    "price": 22.4,
-    "added_at": 1796903797346,
     "obs": "Preço sujeito a alteração."
   },
   {
