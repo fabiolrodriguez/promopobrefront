@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://www.amazon.com.br/dp/B0FMS95QCV?tag=promopobre078-20",
+    "title": "Produto da Amazon",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/fq1wt8jp.jpg",
+    "category": "outros",
+    "price": 169,
+    "added_at": 1797367391020,
+    "obs": "Preço sujeito a alteração."
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B07XJ7BLPL?tag=promopobre078-20",
     "title": "doce, salgado e picante",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/jb43p6xy.jpg",
