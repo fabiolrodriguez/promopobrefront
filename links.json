@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612201900",
+    "title": "Cupons Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1797804048092,
+    "obs": "Cupons:\n▪️ R$ 160 OFF acima de R$ 999: MELIZV\n▪️ R$ 20 OFF acima de R$ 119: MELIZN\n▪️ R$ 60 OFF acima de R$ 399: ZUMELI",
+    "expires_at": 1797976848092
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B07WP5XP8S?tag=promopobre078-20",
     "title": "Timex Relógio masculino Expedition Gallatin de 45 mm",
     "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/ics79888.jpg",
@@ -34,15 +43,6 @@
     "added_at": 1797793243746,
     "category": "alimentos",
     "price": 59.9
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612201528",
-    "title": "Cupom MercadoLivre -  R$ 200 OFF acima de R$ 1599- válido para Celular, PC e tech",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1797791293550,
-    "coupon": "AJMELI",
-    "expires_at": 1797964093550
   },
   {
     "url": "https://produto.mercadolivre.com.br/MLB-4002919471-capa-protetora-colcho-box-casal-padro-matelado-impermeavel-_JM?matt_word=fabiorodriguez2008&matt_tool=12103040&rp=202612201527",
