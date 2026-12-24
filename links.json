@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://meli.la/27MWuZz?rp=202612241612",
+    "title": "Cupom Mercado Livre",
+    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
+    "category": "outros",
+    "added_at": 1798139526893,
+    "coupon": "MELIWE",
+    "expires_at": 1798312326893
+  },
+  {
     "url": "https://www.mercadolivre.com.br/p/MLB72876058?pdp_filters=item_id:MLB6924290308&matt_word=fabiorodriguez2008&matt_tool=12103040",
     "title": "Luminária Emergência 2 Farol Pro 20w Luz Fria 40 Leds",
     "image": "https://http2.mlstatic.com/D_NQ_NP_730316-MLA112895248531_062026-F.jpg",
@@ -64,15 +73,6 @@
     "added_at": 1798126242987,
     "category": "beleza",
     "price": 75.59
-  },
-  {
-    "url": "https://meli.la/27MWuZz?rp=202612241217",
-    "title": "Cupons Mercado Livre",
-    "image": "https://promopobreautofeed.fabio-rodriguez.workers.dev/img/mlcupom.jpg",
-    "category": "outros",
-    "added_at": 1798125443777,
-    "obs": "Cupons:\n▪️ 15% OFF acima de R$ 299, limite R$ 80: 7WMELI\n▪️ 15% OFF acima de R$ 159, limite R$ 40: MELI8J",
-    "expires_at": 1798298243777
   },
   {
     "url": "https://www.amazon.com.br/dp/B0HPL5M15M?tag=promopobre044-20",
