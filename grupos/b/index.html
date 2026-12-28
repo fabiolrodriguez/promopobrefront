@@ -125,7 +125,7 @@
   // Teste A/B de /grupos/ (desde 04/11): esta e a versao B (minimalista). Contadores no worker dos bots, resultado no /painel.
   (function () {
     if (/FBAN|FBAV|FB_IAB|Instagram/i.test(navigator.userAgent || '')) document.getElementById('iab-warning').style.display = 'block';
-    var hit = function (e) { try { navigator.sendBeacon('https://promopobreautofeed.fabio-rodriguez.workers.dev/ab?v=b2&e=' + e); } catch (_) {} };
+    var hit = function (e) { try { navigator.sendBeacon('https://bot.promopobre.com.br/ab?v=b2&e=' + e); } catch (_) {} };
     hit('view');
     document.querySelectorAll('[data-ab]').forEach(function (a) { a.addEventListener('click', function () { hit(a.dataset.ab); }); });
   })();

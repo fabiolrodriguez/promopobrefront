@@ -35,7 +35,7 @@ jobs:
           TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           problem=""
-          if body=$(curl -s -f --max-time 20 --retry 2 --retry-delay 15 https://promopobreautofeed.fabio-rodriguez.workers.dev/health); then
+          if body=$(curl -s -f --max-time 20 --retry 2 --retry-delay 15 https://bot.promopobre.com.br/health); then
             at=$(echo "$body" | jq -r '.monitor_at // empty')
             if [ -n "$at" ]; then
               age=$(( $(date +%s) - at / 1000 ))

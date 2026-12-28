@@ -292,7 +292,7 @@
 <script>
   // Teste A/B de /grupos/ (desde 04/11): esta e a versao A (atual). Contadores no worker dos bots, resultado no /painel.
   (function () {
-    var hit = function (e) { try { navigator.sendBeacon('https://promopobreautofeed.fabio-rodriguez.workers.dev/ab?v=a2&e=' + e); } catch (_) {} };
+    var hit = function (e) { try { navigator.sendBeacon('https://bot.promopobre.com.br/ab?v=a2&e=' + e); } catch (_) {} };
     hit('view');
     document.querySelectorAll('[data-ab]').forEach(function (a) { a.addEventListener('click', function () { hit(a.dataset.ab); }); });
   })();
