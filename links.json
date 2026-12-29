@@ -1,5 +1,14 @@
 [
   {
+    "url": "https://www.amazon.com.br/dp/B01NCDUZXD?tag=promopobre044-20&rp=202612290904",
+    "title": "Chocottone Bauducco 400G",
+    "image": "https://bot.promopobre.com.br/img/w9l91fre.jpg",
+    "category": "outros",
+    "price": 19.75,
+    "added_at": 1798545882204,
+    "obs": "Preço sujeito a alteração."
+  },
+  {
     "url": "https://www.amazon.com.br/dp/B0D6M4LPSR?tag=promopobre044-20",
     "title": "Santino Mala de Bordo 10kg Chicago",
     "image": "https://bot.promopobre.com.br/img/h1668r01.jpg",
@@ -910,15 +919,6 @@
     "category": "outros",
     "price": 199.9,
     "added_at": 1798146938662,
-    "obs": "Preço sujeito a alteração."
-  },
-  {
-    "url": "https://www.amazon.com.br/dp/B01NCDUZXD?tag=promopobre044-20",
-    "title": "Chocottone Bauducco 400G",
-    "image": "https://bot.promopobre.com.br/img/p2uai5yi.jpg",
-    "category": "outros",
-    "price": 19.75,
-    "added_at": 1798144554050,
     "obs": "Preço sujeito a alteração."
   },
   {
